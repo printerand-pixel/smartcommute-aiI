@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartCommute AI</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0b1220;color:#fff}
+.container{display:flex;min-height:100vh}
+.sidebar{width:240px;background:#111c34;padding:20px;position:sticky;top:0;height:100vh}
+.logo{font-size:24px;font-weight:bold;color:#2dd4bf;margin-bottom:25px}
+.nav a{display:block;color:#cbd5e1;text-decoration:none;padding:12px;border-radius:8px;margin-bottom:8px}
+.nav a:hover,.nav a.active{background:#1e293b}
+.main{flex:1;padding:20px;overflow-y:auto}
+.hero{background:linear-gradient(135deg,#0f766e,#14b8a6);padding:20px;border-radius:16px;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:20px}
+.card{background:#111c34;padding:18px;border-radius:14px}
+.card h3{font-size:30px;color:#2dd4bf}
+.section{background:#111c34;padding:18px;border-radius:14px;margin-bottom:20px}
+.routes div,.alerts div{padding:10px;border-bottom:1px solid #23314f}
+button{background:#14b8a6;border:none;color:white;padding:12px 18px;border-radius:8px;cursor:pointer}
+.bottom-nav{display:none}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;text-align:left;border-bottom:1px solid #23314f}
+
+@media(max-width:1024px){
+.cards{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+.container{display:block}
+.sidebar{display:none}
+.main{padding:12px;padding-bottom:80px}
+.cards{grid-template-columns:1fr}
+.bottom-nav{
+display:flex;position:fixed;bottom:0;left:0;right:0;
+background:#111c34;justify-content:space-around;padding:12px;
+}
+.bottom-nav a{color:white;text-decoration:none;font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="sidebar">
+<div class="logo">SmartCommute AI</div>
+<div class="nav">
+<a class="active" href="#home">Home</a>
+<a href="#traffic">Traffic</a>
+<a href="#routes">Routes</a>
+<a href="#cabs">Cabs</a>
+<a href="#manager">Manager</a>
+</div>
+</div>
+
+<div class="main">
+<div class="hero" id="home">
+<h1>Leave at 8:17 AM</h1>
+<p>Arrive by 9:00 AM • 94% Confidence • Via Hosur Road</p>
+</div>
+
+<div class="cards">
+<div class="card"><h3>43m</h3><p>Travel Time</p></div>
+<div class="card"><h3>94%</h3><p>ETA Accuracy</p></div>
+<div class="card"><h3>+22%</h3><p>Traffic After 8:30</p></div>
+<div class="card"><h3>412</h3><p>Employees Tracked</p></div>
+</div>
+
+<div class="section" id="traffic">
+<h2>Live Traffic Status</h2><br>
+<p>🟢 Hosur Road - Clear</p>
+<p>🟡 NICE Road - Moderate</p>
+<p>🔴 Silk Board - Heavy</p>
+</div>
+
+<div class="section routes" id="routes">
+<h2>Route Comparison</h2><br>
+<div>Hosur Road — 43 mins ⭐ Recommended</div>
+<div>NICE Road — 51 mins</div>
+<div>Silk Board — 68 mins</div>
+</div>
+
+<div class="section" id="cabs">
+<h2>Shared Cab Suggestions</h2><br>
+<button>Book 8:12 AM Cab</button>
+</div>
+
+<div class="section alerts">
+<h2>Notifications</h2><br>
+<div>Traffic expected to rise after 8:30 AM.</div>
+<div>Your cab booking is confirmed.</div>
+<div>Alternative route available.</div>
+</div>
+
+<div class="section" id="manager">
+<h2>Transport Manager Dashboard</h2><br>
+<div class="table-wrap">
+<table>
+<tr><th>Time Slot</th><th>Demand</th><th>Cabs Needed</th></tr>
+<tr><td>8:00–8:15</td><td>High</td><td>8</td></tr>
+<tr><td>8:15–8:30</td><td>Very High</td><td>12</td></tr>
+<tr><td>8:30–8:45</td><td>Medium</td><td>6</td></tr>
+</table>
+</div>
+</div>
+</div>
+</div>
+
+<div class="bottom-nav">
+<a href="#home">Home</a>
+<a href="#traffic">Traffic</a>
+<a href="#routes">Routes</a>
+<a href="#cabs">Cab</a>
+<a href="#manager">Manager</a>
+</div>
+</body>
+</html>
